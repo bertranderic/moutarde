@@ -9,8 +9,8 @@ from cryptography.exceptions import InvalidTag
 import getpass
 from art import *
 
-moutarde = text2art("MOUTARDE")
-print(moutarde)
+mustard = text2art("MUSTARD")
+print(mustard)
 
 CHUNK_SIZE = 64 * 1024  # 64 Ko
 
@@ -163,7 +163,7 @@ def lancer_dechiffrement():
 
 # 1. Création de la fenêtre principale
 fenetre = tk.Tk()
-fenetre.title("Moutarde - Chiffrement PDF")
+fenetre.title("Mustard - Chiffrement")
 fenetre.geometry("450x250")
 
 # 2. Section pour choisir le dossier
